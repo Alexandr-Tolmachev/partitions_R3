@@ -2,7 +2,7 @@
 
 [Read the paper (PDF)](paper.pdf) by Alexander Tolmachev.
 
-The code checks the two inequalities in Theorem 1, `0.89053 < d_{3,4} < 0.9348`, the eight upper bounds in Table 1 and the four-ball covering corollary. All certificate data are in this repository.
+The code checks the two inequalities in Theorem 1, $0.89053 < d_{3,4} < 0.9348$, the eight upper bounds in Table 1 and the four-ball covering corollary. All certificate data are in this repository.
 
 ## First run
 
