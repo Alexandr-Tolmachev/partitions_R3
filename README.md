@@ -2,7 +2,32 @@
 
 [Read the paper (PDF)](paper.pdf) by Alexander Tolmachev.
 
-The code checks the two inequalities in Theorem 1, $0.89053 < d_{3,4} < 0.9348$, the eight upper bounds in Table 1 and the four-ball covering corollary. All certificate data are in this repository.
+## Main results
+
+For a set of diameter one in $\mathbb{R}^3$, how small can we guarantee the diameter of each of its $k$ parts to be? Write $d_{3,k}$ for the infimum of all such guarantees. For four parts, Theorem 1 gives
+
+$$
+0.89053 < d_{3,4} < 0.9348.
+$$
+
+A 145-point set gives the lower bound. For the upper bound, the proof uses the position of the set inside an enclosing polyhedron to choose a four-part cover. Together the two bounds narrow the previously known interval by about 42%. A separate 66-point example already requires a larger part diameter than the ball does.
+
+### Five to twelve parts
+
+Theorem 2 gives the following upper bounds. The last column shows how much of the gap between the earlier upper bound and the known lower bound is closed (Table 1 of the paper).
+
+| Parts | Known lower bound | Earlier upper bound | Upper bound in this paper | Gap reduction |
+| ---: | ---: | ---: | ---: | ---: |
+| 5 | 0.86602 | 0.9425 | **0.91023** | 42.2% |
+| 6 | 0.81649 | 0.9425 | **0.82843** | 90.5% |
+| 7 | 0.7071 | 0.9425 | **0.78632** | 66.3% |
+| 8 | 0.7071 | 0.86603 | **0.75309** | 71.1% |
+| 9 | 0.62853 | 0.86603 | **0.73081** | 56.9% |
+| 10 | 0.6 | 0.86603 | **0.68013** | 69.9% |
+| 11 | 0.57495 | 0.86603 | **0.6625** | 69.9% |
+| 12 | 0.55277 | 0.70711 | **0.62839** | 51.0% |
+
+The same family of eleven enclosing polyhedra also shows that four closed balls of radius **0.49938** suffice to cover every set of diameter one in three-dimensional Euclidean space.
 
 ## First run
 
