@@ -1,20 +1,22 @@
 # Partitioning Three-Dimensional Sets into Four Parts of Smaller Diameter
 
-The code checks the two inequalities in Theorem 1, `0.89053 < d_{3,4} < 0.9348`, the eight upper bounds in Table 1 and the four-ball covering corollary. All certificate data are in this archive.
+[Read the paper (PDF)](paper.pdf) by Alexander Tolmachev.
+
+The code checks the two inequalities in Theorem 1, `0.89053 < d_{3,4} < 0.9348`, the eight upper bounds in Table 1 and the four-ball covering corollary. All certificate data are in this repository.
 
 ## First run
 
-With Python 3.10 or later, from the directory containing the downloaded ZIP, run
+With Git and Python 3.10 or later installed, clone the repository and run the sample check:
 
 ```sh
-python3 -m zipfile -e four-partitions-review-code.zip .
-cd diameter-verification
+git clone https://github.com/Alexandr-Tolmachev/partitions_R3.git
+cd partitions_R3
 python3 verify.py sample
 ```
 
 On Windows, use `py -3` in place of `python3` if that is how Python is installed. The check runs offline with the standard library. It ends with `PASS sample` and exit status 0. It took about one second on our Linux test machine.
 
-The sample checks the archive checksums, all three finite lower-bound examples, and the 36-point obstruction in the enclosure O₂. For Figure 1 it identifies the critical pair (points 16 and 139). For Figure 2 it finds nine candidate pairs and eight replacement covers in one branch. It also reproduces the local calculation at the terminal giving the largest squared upper bound. The universal claim requires checking every class.
+The sample checks the checksums in `SHA256SUMS`, all three finite lower-bound examples, and the 36-point obstruction in the enclosure O₂. For Figure 1 it identifies the critical pair (points 16 and 139). For Figure 2 it finds nine candidate pairs and eight replacement covers in one branch. It also reproduces the local calculation at the terminal giving the largest squared upper bound. The universal claim requires checking every class.
 
 ## Check the theorems
 
